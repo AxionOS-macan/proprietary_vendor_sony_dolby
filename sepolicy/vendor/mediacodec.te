@@ -1,0 +1,2 @@
+# AIDL DMS
+typeattribute mediacodec hal_aidl_dms_client;
