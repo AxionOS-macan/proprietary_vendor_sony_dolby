@@ -17,7 +17,7 @@ vendor/lib64/vendor.dolby.hardware.dms@2.0.so|5ecc463bb13a682a7d8b67feab613ac05a
 # Dolby Codec2
 vendor/bin/hw/vendor.dolby.media.c2-default-service-dax|bc6da005047228ccb5228b6dc8e4da03314cbbb5
 vendor/etc/init/vendor.dolby.media.c2-default-service-dax.rc|c7c5ca4a224c3b02783394a41dd240caab2cf955
-vendor/etc/media_codecs_dolby_audio.xml|3119c61cc5471bb7902ac8b1ccd5785bb55a1918
+vendor/etc/media_codecs_dolby_audio.xml|3119c61cc5471bb7902ac8b1ccd5785bb55a1918|4bd36201a93af6630c5af022823af315c1235e97
 vendor/lib64/libcodec2_soft_ac4dec.so|316bd48a5448f07998d9fe14e166757170aa9126
 vendor/lib64/libcodec2_soft_ddpdec.so|ba13c94b62b31955366323e14a49cd685d3891f8
 vendor/lib64/libcodec2_store_dolby.so|a7b801583b488faac58b82a61604b1408f002ac3

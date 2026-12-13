@@ -73,6 +73,11 @@ blob_fixups: blob_fixups_user_type = {
         '<volume-leveler-enable value="true"',
         '<volume-leveler-enable value="false"',
     ),
+    # List dolby decoders as hardware accelerated.
+    'vendor/etc/media_codecs_dolby_audio.xml': blob_fixup().regex_replace(
+        r'\n *<Attribute name="software-codec" />',
+        '',
+    ),
     'vendor/etc/init/dms-service.rc': blob_fixup().regex_replace(
         r'(    class hal\n)(?!    interface aidl vendor\.dolby\.dms\.IDms/default\n)',
         r'\1    interface aidl vendor.dolby.dms.IDms/default\n',
