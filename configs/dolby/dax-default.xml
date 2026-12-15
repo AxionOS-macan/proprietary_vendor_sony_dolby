@@ -296,7 +296,7 @@
       <mi-adaptive-virtualizer-steering-enable value="true"/>
       <volume-modeler-enable value="false"/>
       <drc-metadata/>
-      <reverb-suppression-enable value="true"/>
+      <reverb-suppression-enable value="false"/>
       <reverb-suppression-amount value="2"/>
       <headphone-virtualizer-mode value="2"/>
       <advanced-headphone-virtualizer-rendering-config value="35,32568,11164,5090,0,3,3,3"/>
@@ -342,7 +342,7 @@
         <surround-decoder-enable value="true"/>
         <surround-boost value="0"/>
         <volmax-boost value="32"/>
-        <hearing-protection-enable value="true"/>
+        <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-147"/>
         <hearing-protection-attenuation-attack-time value="900"/>
@@ -371,7 +371,7 @@
         <surround-decoder-enable value="true"/>
         <surround-boost value="0"/>
         <volmax-boost value="32"/>
-        <hearing-protection-enable value="true"/>
+        <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-147"/>
         <hearing-protection-attenuation-attack-time value="900"/>
@@ -443,7 +443,7 @@
         <surround-decoder-enable value="true"/>
         <surround-boost value="0"/>
         <volmax-boost value="32"/>
-        <hearing-protection-enable value="true"/>
+        <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-156"/>
         <hearing-protection-attenuation-attack-time value="900"/>
@@ -472,7 +472,7 @@
         <surround-decoder-enable value="true"/>
         <surround-boost value="0"/>
         <volmax-boost value="32"/>
-        <hearing-protection-enable value="true"/>
+        <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-156"/>
         <hearing-protection-attenuation-attack-time value="900"/>
@@ -498,7 +498,7 @@
       <mi-adaptive-virtualizer-steering-enable value="false"/>
       <volume-modeler-enable value="false"/>
       <drc-metadata/>
-      <reverb-suppression-enable value="true"/>
+      <reverb-suppression-enable value="false"/>
       <reverb-suppression-amount value="2"/>
       <headphone-virtualizer-mode value="2"/>
       <advanced-headphone-virtualizer-rendering-config value="103,32568,11164,5090,0,3,3,3"/>
@@ -544,7 +544,7 @@
         <surround-decoder-enable value="true"/>
         <surround-boost value="0"/>
         <volmax-boost value="32"/>
-        <hearing-protection-enable value="true"/>
+        <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-147"/>
         <hearing-protection-attenuation-attack-time value="900"/>
@@ -573,7 +573,7 @@
         <surround-decoder-enable value="true"/>
         <surround-boost value="0"/>
         <volmax-boost value="32"/>
-        <hearing-protection-enable value="true"/>
+        <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-147"/>
         <hearing-protection-attenuation-attack-time value="900"/>
@@ -591,7 +591,7 @@
       </endpoint_type>
     </data>
   </profile>
-  <profile id="3" name="Custom" group="default">
+  <profile id="3" name="Game" group="default">
     <data>
       <mi-dv-leveler-steering-enable value="false"/>
       <mi-ieq-steering-enable value="false"/>
@@ -599,14 +599,14 @@
       <mi-adaptive-virtualizer-steering-enable value="false"/>
       <volume-modeler-enable value="false"/>
       <drc-metadata/>
-      <reverb-suppression-enable value="true"/>
+      <reverb-suppression-enable value="false"/>
       <reverb-suppression-amount value="2"/>
       <headphone-virtualizer-mode value="2"/>
       <advanced-headphone-virtualizer-rendering-config value="103,32568,11164,5090,0,3,3,3"/>
       <endpoint_type id="speaker">
-        <include ieq_preset="3"/>
-        <ieq-enable value="false"/>
-        <ieq-amount value="6"/>
+        <include ieq_preset="1"/>
+        <ieq-enable value="true"/>
+        <ieq-amount value="4"/>
         <calibration-boost value="0"/>
         <dialog-enhancer-enable value="false"/>
         <dialog-enhancer-amount value="6"/>
@@ -633,19 +633,19 @@
         <virtual-bass-process-enable value="false"/>
       </endpoint_type>
       <endpoint_type id="headphone">
-        <include ieq_preset="2"/>
-        <ieq-enable value="false"/>
-        <ieq-amount value="6"/>
+        <include ieq_preset="3"/>
+        <ieq-enable value="true"/>
+        <ieq-amount value="9"/>
         <calibration-boost value="0"/>
-        <dialog-enhancer-enable value="false"/>
-        <dialog-enhancer-amount value="4"/>
+        <dialog-enhancer-enable value="true"/>
+        <dialog-enhancer-amount value="6"/>
         <dialog-enhancer-ducking value="0"/>
         <mi-virtualizer-binaural-steering-enable value="false"/>
-        <peak-value value="160"/>
+        <peak-value value="256"/>
         <surround-decoder-enable value="true"/>
-        <surround-boost value="0"/>
+        <surround-boost value="96"/>
         <volmax-boost value="32"/>
-        <hearing-protection-enable value="true"/>
+        <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-147"/>
         <hearing-protection-attenuation-attack-time value="900"/>
@@ -655,10 +655,10 @@
         <volume-leveler-in-target value="-256"/>
         <volume-leveler-out-target value="-256"/>
         <graphic-equalizer-enable value="true"/>
-        <virtualizer-enable value="false"/>
+        <virtualizer-enable value="true"/>
         <virtualizer-start-band value="0"/>
         <headphone-virtualizer-steerer-source-distance value="4"/>
-        <bass-enhancer-enable value="false"/>
+        <bass-enhancer-enable value="true"/>
         <virtual-bass-process-enable value="false"/>
       </endpoint_type>
       <endpoint_type id="other">
@@ -674,7 +674,7 @@
         <surround-decoder-enable value="true"/>
         <surround-boost value="0"/>
         <volmax-boost value="32"/>
-        <hearing-protection-enable value="true"/>
+        <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-147"/>
         <hearing-protection-attenuation-attack-time value="900"/>
@@ -746,7 +746,7 @@
         <surround-decoder-enable value="true" />
         <surround-boost value="0" />
         <volmax-boost value="32" />
-        <hearing-protection-enable value="true"/>
+        <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-147"/>
         <hearing-protection-attenuation-attack-time value="900" />
@@ -775,7 +775,7 @@
         <surround-decoder-enable value="true" />
         <surround-boost value="0" />
         <volmax-boost value="32" />
-        <hearing-protection-enable value="true"/>
+        <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-147"/>
         <hearing-protection-attenuation-attack-time value="900" />
