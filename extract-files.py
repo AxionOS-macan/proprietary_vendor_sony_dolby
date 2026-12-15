@@ -69,10 +69,6 @@ blob_fixups: blob_fixups_user_type = {
         rb'\x1f\x01\x09\xeb\x41\x01\x00\x54\xe0\x03\x13\x2a\xf4\x4f\x58\xa9\xfc\xab\x40\xf9',
         b'\x1f\x01\x09\xeb\x41\x01\x00\x54\x20\x00\x80\x52\xf4\x4f\x58\xa9\xfc\xab\x40\xf9',
     ),
-    'vendor/etc/dolby/dax-default.xml': blob_fixup().regex_replace(
-        '<volume-leveler-enable value="true"',
-        '<volume-leveler-enable value="false"',
-    ),
     # List dolby decoders as hardware accelerated.
     'vendor/etc/media_codecs_dolby_audio.xml': blob_fixup().regex_replace(
         r'\n *<Attribute name="software-codec" />',
