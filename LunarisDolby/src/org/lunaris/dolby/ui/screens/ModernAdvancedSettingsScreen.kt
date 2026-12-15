@@ -351,13 +351,15 @@ private fun ModernAdvancedSettingsContent(
                                     title = stringResource(R.string.dolby_hp_virtualizer),
                                     subtitle = stringResource(R.string.dolby_hp_virtualizer_summary),
                                     checked = state.profileSettings.headphoneVirtualizerEnabled,
-                                    badgeText = state.profileSettings.stereoWideningAmount.toString(),
+                                    badgeText = state.profileSettings.stereoWideningAmount.toString()
+                                        .takeIf { viewModel.stereoWideningSupported },
                                     onCheckedChange = { viewModel.setHeadphoneVirtualizer(it) },
                                     icon = Icons.Rounded.Headphones
                                 )
 
                                 AnimatedVisibility(
-                                    visible = state.profileSettings.headphoneVirtualizerEnabled,
+                                    visible = viewModel.stereoWideningSupported &&
+                                        state.profileSettings.headphoneVirtualizerEnabled,
                                     enter = fadeIn(MaterialTheme.motionScheme.defaultEffectsSpec()) +
                                         expandVertically(MaterialTheme.motionScheme.defaultSpatialSpec()),
                                     exit = fadeOut(MaterialTheme.motionScheme.fastEffectsSpec()) +
